@@ -260,10 +260,6 @@
         "value": 43
     },
     {
-        "name": "编译器",
-        "value": 43
-    },
-    {
         "name": "Btrfs",
         "value": 43
     },
@@ -281,6 +277,10 @@
     },
     {
         "name": "Cloudflare",
+        "value": 42
+    },
+    {
+        "name": "编译器",
         "value": 42
     },
     {
