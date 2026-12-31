@@ -1,1 +1,0 @@
-import{i,n,r,t}from"./chunk-TICWLB2K-D7JALcWQ.js";import"./chunk-XXDRQBXY-CVj91BW-.js";import"./chunk-POPQ4Y6H-Cs5NF1fV.js";import{Lr as e}from"./mermaid.core-BiGt-hKi.js";import"./chunk-F27PBJKO-CfoPdPT7.js";var a={parser:n,get db(){return new t},renderer:r,styles:i,init:e(i=>{i.class||={},i.class.arrowMarkerAbsolute=i.arrowMarkerAbsolute},`init`)};export{a as diagram};

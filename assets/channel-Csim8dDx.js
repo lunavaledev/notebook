@@ -1,1 +1,0 @@
-import{Mr as e,Nr as t}from"./mermaid.core-BiGt-hKi.js";var n=(n,r)=>t.lang.round(e.parse(n)[r]);export{n as t};
